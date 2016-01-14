@@ -1,0 +1,3 @@
+Welcome to the PICcms wiki!
+1. 上传图片后在后台显示为空白：刷新
+2. 
